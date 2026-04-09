@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Porque si colocas el botón ahí, lo estás poniendo una sola vez para toda la pantalla, no para cada fila. Solo sirve si deseas eliminar todos los pedidos a la vez (botón global).-->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<!-- Contenido desplazable -->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/logohappy2"
+    android:padding="16dp">
+
+
+    <TableLayout
+        android:id="@+id/tablaReservas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+        <!-- Cabecera -->
+        <TableRow>
+
+            <TextView
+                android:padding="14dp"
+                android:text="Tipo de Reserva"
+                android:textAlignment="center"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:padding="8dp"
+                android:text="Fecha Reserva"
+                android:textAlignment="center"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+
+
+
+
+    </TableLayout>
+
+
+
+
+</ScrollView>
+
+
+</LinearLayout>

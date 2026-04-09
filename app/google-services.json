@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416565254411",
+    "project_id": "apphappyland-e1944",
+    "storage_bucket": "apphappyland-e1944.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416565254411:android:64fdeafbbb185a66b9ea0e",
+        "android_client_info": {
+          "package_name": "com.example.appproyecto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgjhFvuiuiQqJQ51CEYB3FtcpwhfLfGpE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
